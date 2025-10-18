@@ -1,0 +1,5 @@
+{
+  "name": "Nova CRM Prototype",
+  "description": "A fully functional CRM system prototype that simulates real-world customer relationship management operations using dummy data. It demonstrates lead tracking, customer management, sales pipelines, and analytics dashboards in a modern, responsive interface.",
+  "requestFramePermissions": []
+}

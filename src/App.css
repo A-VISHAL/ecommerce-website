@@ -1,0 +1,114 @@
+/* General body and root styling */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Ensure html, body, and root div take full height */
+  font-family: 'Inter', sans-serif; /* Using the font you imported in index.html */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5; /* Light background for the whole page */
+  color: #333; /* Default text color */
+}
+
+/* Main App container styling */
+.App {
+  display: flex;
+  flex-direction: column; /* Stacks header, then main content area */
+  min-height: 100vh; /* Ensure app takes at least full viewport height */
+  background-color: #fff; /* White background for the app content itself */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden; /* To handle any overflowing content */
+}
+
+/* Header styling */
+.App-header {
+  background-color: #2DD4BF; /* Primary color from your tailwind config */
+  padding: 15px 20px;
+  color: white;
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 0; /* No margin below header to connect with main content */
+}
+
+/* Styling for the main content area alongside the sidebar */
+.App > div { /* This targets the div that contains Header, Sidebar, and main content */
+  display: flex;
+  flex-grow: 1; /* Allows it to take up remaining vertical space */
+}
+
+.App > div > main { /* Styling for the actual <main> tag */
+  flex-grow: 1; /* Allows main content to take up remaining horizontal space */
+  padding: 20px;
+  background-color: #fff; /* Main content background */
+  border-left: 1px solid #eee; /* Separator from sidebar */
+  overflow-y: auto; /* Allow scrolling if content is long */
+}
+
+/* You might want to add basic styles for your Sidebar and Header components here as well,
+   or style them within their own files/inline, or use Tailwind classes. */
+
+/* Basic LoginView form styling (to make it look decent without Tailwind on it directly) */
+/* These styles are also defined inline in LoginView.tsx, you can decide where to keep them */
+/* If you remove inline styles from LoginView.tsx, these would apply */
+/*
+.auth-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 50px auto;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    background-color: #f9f9f9;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+}
+
+.auth-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.auth-button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.auth-button {
+    flex: 1;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+}
+.auth-button:hover {
+    background-color: #0056b3;
+}
+.auth-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.auth-message {
+    color: red;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+*/
